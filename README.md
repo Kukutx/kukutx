@@ -12,8 +12,8 @@
 </p>
 
 <p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Ubuntu&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=720&lines=Hi+there+%F0%9F%91%8B%2C+I%27m+Kukutx;Full-stack+Developer+%C2%B7+Flutter+%C2%B7+.NET+%C2%B7+TypeScript;Building+clean%2C+reliable+products+that+actually+ship." alt="Typing SVG">
+  <a href="https://github.com/Kukutx/github-profile-forge">
+    <img src="https://github-profile-forge.liuzhongli.workers.dev/api/typing?lines=Hi+there+%F0%9F%91%8B%2C+I%27m+Kukutx;Full-stack+Developer+%C2%B7+Flutter+%C2%B7+.NET+%C2%B7+TypeScript;Building+clean%2C+reliable+products+that+actually+ship.&font=sans-serif&size=24&pause=1&center=true&width=720&height=60&accent=36BCF7&bg=transparent&hide_border=true" alt="Hi there, I'm Kukutx. Full-stack Developer · Flutter · .NET · TypeScript. Building clean, reliable products that actually ship.">
   </a>
 </p>
 
@@ -59,7 +59,7 @@ I am a Chinese full-stack developer living in Italy. I started programming in 20
 <code><img height="40" width="40" src="https://raw.githubusercontent.com/github/explore/main/topics/google-cloud/google-cloud.png"></code>
 <code><img height="40" width="40" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png"></code>
 
-| <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats-one-bice.vercel.app/api?username=Kukutx&show_icons=true&include_all_commits=true&theme=buefy&hide_border=true" alt="kukutx's github stats" /></a> | <a href="https://github.com/anuraghazra/github-readme-stats"><img align="center" src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=Kukutx&layout=compact&theme=buefy&hide_border=true" alt="Top Language" /></a> |
+| <a href="https://github.com/Kukutx/github-profile-forge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-forge.liuzhongli.workers.dev/api/stats?username=Kukutx&show=contributions,commits,pull_requests,issues,stars&hide_border=true&theme=dark"><img align="center" src="https://github-profile-forge.liuzhongli.workers.dev/api/stats?username=Kukutx&show=contributions,commits,pull_requests,issues,stars&hide_border=true&theme=light" alt="Kukutx's GitHub statistics" /></picture></a> | <a href="https://github.com/Kukutx/github-profile-forge"><picture><source media="(prefers-color-scheme: dark)" srcset="https://github-profile-forge.liuzhongli.workers.dev/api/languages?username=Kukutx&layout=compact&hide_border=true&theme=dark"><img align="center" src="https://github-profile-forge.liuzhongli.workers.dev/api/languages?username=Kukutx&layout=compact&hide_border=true&theme=light" alt="Kukutx's primary languages" /></picture></a> |
 | ------------- | ------------- |
 
 
